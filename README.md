@@ -1,5 +1,3 @@
-# Photography-Portfolio
-A modern and responsive photography portfolio website built using HTML and CSS, featuring a stunning hero section, photo gallery, about section, contact form, and elegant dark-themed design.
 📸 Photography Portfolio
 
 A modern and responsive photography portfolio website built using HTML5 and CSS3. This website showcases beautiful photography through an elegant dark-themed design with attractive layouts and smooth hover effects.
